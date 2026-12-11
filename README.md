@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Newsletter Sponsor Tracker actor on Apify. Give it newsletter links to see who sponsors them, or a brand to see which newsletters it sponsors.
 
+![Newsletter Sponsor Tracker output sample](docs/screenshots/newsletter-sponsor-tracker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
